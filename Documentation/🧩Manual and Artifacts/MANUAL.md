@@ -28,7 +28,7 @@ The node image and the OS API image hold a copy of the library. A change shows o
 1. Find the supply in the OS Instruments tab.
 2. Open its touch panel.
 
-> **CAUTION:** Disconnect the load before you set a new voltage, if the load can be damaged.
+> **CAUTION:** Disconnect the load before you set a new voltage, if the new voltage can damage the load.
 
 3. Set the voltage and the current limit with the two controls.
 4. Push SET V AND I to send both values in one message.
