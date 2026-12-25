@@ -43,9 +43,9 @@ The node image and the OS API image hold a copy of the library. A change shows o
 
 The first tab has an output switch and three needle meters. The second page holds the set controls and the readback values.
 
-![The 66101A panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.](../%F0%9F%93%B8Shots/panel-66101A.png)
+![The 66101A panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.](../%F0%9F%93%B8Shots/panel-66101A.png)
 
-*The 66101A panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.*
+*The 66101A panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.*
 
 The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
